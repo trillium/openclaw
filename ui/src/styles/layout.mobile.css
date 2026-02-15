@@ -239,6 +239,13 @@
     font-size: 14px;
   }
 
+  /* Ensure placeholder text doesn't wrap awkwardly */
+  .chat-compose__field textarea::placeholder {
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
   /* Log stream */
   .log-stream {
     border-radius: var(--radius-md);
@@ -349,6 +356,13 @@
     min-height: 52px;
     padding: 8px 10px;
     font-size: 13px;
+  }
+
+  /* Ensure placeholder text doesn't wrap on small screens */
+  .chat-compose__field textarea::placeholder {
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
   }
 
   .btn {
