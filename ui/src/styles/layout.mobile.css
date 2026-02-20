@@ -232,6 +232,16 @@
     gap: 8px;
   }
 
+  /* Make compose row wrap on mobile - input on top, buttons below */
+  .chat-compose__row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .chat-compose__field {
+    width: 100%;
+  }
+
   .chat-compose__field textarea {
     min-height: 60px;
     padding: 8px 10px;
@@ -244,6 +254,16 @@
     text-overflow: ellipsis;
     white-space: nowrap;
     overflow: hidden;
+  }
+
+  /* Make action buttons horizontal and full width */
+  .chat-compose__actions {
+    flex-direction: row;
+    width: 100%;
+  }
+
+  .chat-compose__actions .btn {
+    flex: 1;
   }
 
   /* Log stream */
@@ -352,6 +372,16 @@
     padding: 8px 10px;
   }
 
+  /* Make compose row wrap on small mobile - input on top, buttons below */
+  .chat-compose__row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .chat-compose__field {
+    width: 100%;
+  }
+
   .chat-compose__field textarea {
     min-height: 52px;
     padding: 8px 10px;
@@ -363,6 +393,16 @@
     text-overflow: ellipsis;
     white-space: nowrap;
     overflow: hidden;
+  }
+
+  /* Make action buttons horizontal and full width */
+  .chat-compose__actions {
+    flex-direction: row;
+    width: 100%;
+  }
+
+  .chat-compose__actions .btn {
+    flex: 1;
   }
 
   .btn {
